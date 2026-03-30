@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/$HITTU/Desktop/SourceCodes/Project pipline//**)",
+      "Read(//c/Users/$HITTU/Desktop/SourceCodes/Project pipline/02-projects//**)"
+    ]
+  }
+}
